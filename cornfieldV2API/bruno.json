@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "cornfieldV2API",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,15 @@
+docs/
+logs/
+.DS_Store
+.vscode/
+.cursor/
+.idea/
+.env
+*.env
+*.env.example
+*.ini
+*.yaml
+*.xml
+
+*.exe
+*.dll
